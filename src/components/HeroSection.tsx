@@ -1,0 +1,75 @@
+import { motion } from "framer-motion";
+import { ArrowRight, Zap } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import heroImage from "@/assets/hero-solar.jpg";
+
+const stats = [
+  { value: "65MW+", label: "Residential" },
+  { value: "30MW+", label: "Ground Mount" },
+  { value: "20,000+", label: "Homes Solarized" },
+  { value: "65+", label: "Cities Presence" },
+];
+
+const HeroSection = () => {
+  return (
+    <section className="relative min-h-screen flex items-center overflow-hidden">
+      {/* Background image */}
+      <div className="absolute inset-0">
+        <img src={heroImage} alt="Premium solar installation on luxury villa" className="w-full h-full object-cover" />
+        <div className="absolute inset-0 bg-charcoal/70" />
+        <div className="absolute inset-0 bg-gradient-to-r from-charcoal/90 via-charcoal/60 to-transparent" />
+      </div>
+
+      <div className="relative container pt-32 pb-20">
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, ease: "easeOut" }}
+          className="max-w-3xl"
+        >
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 border border-accent/30 mb-8">
+            <Zap className="w-4 h-4 text-accent" />
+            <span className="text-sm font-medium text-accent">Energy Independence Starts Now</span>
+          </div>
+
+          <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-[0.95] tracking-tight text-charcoal-foreground mb-6">
+            Reduce your<br />
+            electricity bill<br />
+            to <span className="text-gradient-gold">₹0*</span>
+          </h1>
+
+          <p className="text-lg md:text-xl text-charcoal-foreground/70 max-w-xl mb-10 leading-relaxed">
+            Premium rooftop solar solutions engineered for performance, scale, and long-term financial return.
+          </p>
+
+          <div className="flex flex-col sm:flex-row gap-4 mb-16">
+            <Button className="bg-accent text-accent-foreground hover:bg-accent/90 text-base px-8 py-6 font-display font-semibold animate-glow-pulse">
+              Get Free Solar Consultation
+              <ArrowRight className="ml-2 w-5 h-5" />
+            </Button>
+            <Button variant="outline" className="border-charcoal-foreground/30 text-charcoal-foreground hover:bg-charcoal-foreground/10 text-base px-8 py-6 font-display font-semibold">
+              Explore Solar Solutions
+            </Button>
+          </div>
+        </motion.div>
+
+        {/* Trust strip */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6, delay: 0.4 }}
+          className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl"
+        >
+          {stats.map((s) => (
+            <div key={s.label} className="border-l-2 border-accent/50 pl-4">
+              <div className="font-display text-2xl md:text-3xl font-bold text-charcoal-foreground">{s.value}</div>
+              <div className="text-sm text-charcoal-foreground/60">{s.label}</div>
+            </div>
+          ))}
+        </motion.div>
+      </div>
+    </section>
+  );
+};
+
+export default HeroSection;
