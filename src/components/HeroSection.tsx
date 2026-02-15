@@ -47,7 +47,7 @@ const HeroSection = () => {
               Get Free Solar Consultation
               <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
-            <Button variant="outline" className="border-charcoal-foreground/30 text-charcoal-foreground hover:bg-charcoal-foreground/10 text-base px-8 py-6 font-display font-semibold">
+            <Button variant="outline" className="border-charcoal-foreground/30 text-foreground hover:bg-charcoal-foreground/10 text-base px-8 py-6 font-display font-semibold">
               Explore Solar Solutions
             </Button>
           </div>
