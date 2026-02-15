@@ -14,7 +14,7 @@ const Navbar = () => {
   ];
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-lg border-b border-border/50">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-card backdrop-blur-lg border-b border-border/50">
       <div className="container flex items-center justify-between h-20">
         <a href="#" className="flex items-center">
           <img src={logoFull} alt="Solar & Services" className="h-12" />
@@ -26,7 +26,7 @@ const Navbar = () => {
             <a
               key={l.label}
               href={l.href}
-              className="text-sm font-medium text-foreground/70 hover:text-accent transition-colors duration-200"
+              className="text-sm font-medium text-foreground/50 hover:text-accent transition-colors duration-200"
             >
               {l.label}
             </a>
