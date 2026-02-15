@@ -6,7 +6,7 @@ const Footer = () => {
       <div className="container">
         <div className="grid md:grid-cols-3 gap-12 mb-12">
           <div>
-            <img src={logoFull} alt="Solar & Services" className="h-10 mb-4 brightness-200" />
+            
             <p className="text-primary-foreground/60 text-sm leading-relaxed">
               Premium rooftop and ground-mount solar solutions engineered for performance, scale, and long-term financial return.
             </p>
@@ -32,8 +32,8 @@ const Footer = () => {
           © {new Date().getFullYear()} Solar & Services. All rights reserved.
         </div>
       </div>
-    </footer>
-  );
+    </footer>);
+
 };
 
 export default Footer;
