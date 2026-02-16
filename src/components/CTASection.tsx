@@ -11,11 +11,11 @@ const CTASection = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="max-w-2xl mx-auto"
-        >
-          <h2 className="font-display text-4xl md:text-5xl font-bold mb-6">
-            Stop Renting Electricity.<br />
-            <span className="text-gradient-gold">Own Your Power.</span>
+          className="max-w-2xl mx-auto">
+
+          <h2 className="font-display text-4xl md:text-5xl font-bold mb-6">Stop Renting Electricity
+Own Your Power<br />
+            <span className="text-gradient-gold mx-0 px-0"> Own Your Power</span>
           </h2>
           <p className="text-charcoal-foreground/60 text-lg mb-10">
             Book your free solar audit today and discover how much you can save.
@@ -26,8 +26,8 @@ const CTASection = () => {
           </Button>
         </motion.div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
 
 export default CTASection;
