@@ -4,11 +4,11 @@ import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-solar.jpg";
 
 const stats = [
-  { value: "65MW+", label: "Residential" },
-  { value: "30MW+", label: "Ground Mount" },
-  { value: "20,000+", label: "Homes Solarized" },
-  { value: "65+", label: "Cities Presence" },
-];
+{ value: "65MW+", label: "Residential" },
+{ value: "30MW+", label: "Ground Mount" },
+{ value: "20,000+", label: "Homes Solarized" },
+{ value: "65+", label: "Cities Presence" }];
+
 
 const HeroSection = () => {
   return (
@@ -25,21 +25,21 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, ease: "easeOut" }}
-          className="max-w-3xl"
-        >
+          className="max-w-3xl">
+
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-accent/10 border border-accent/30 mb-8">
             <Zap className="w-4 h-4 text-accent" />
             <span className="text-sm font-medium text-accent">Energy Independence Starts Now</span>
           </div>
 
-          <h1 className="font-display text-5xl md:text-7xl lg:text-8xl font-bold leading-[0.95] tracking-tight text-charcoal-foreground mb-6">
-            Reduce your<br />
+          <h1 className="font-display text-5xl md:text-7xl font-bold leading-[0.95] tracking-tight text-charcoal-foreground mb-6 lg:text-7xl">Reduce your
+electricity bill to ₹0*<br />
             electricity bill<br />
             to <span className="text-gradient-gold">₹0*</span>
           </h1>
 
-          <p className="text-lg md:text-xl text-charcoal-foreground/70 max-w-xl mb-10 leading-relaxed">
-            Premium rooftop solar solutions engineered for performance, scale, and long-term financial return.
+          <p className="text-lg text-charcoal-foreground/70 max-w-xl mb-10 leading-relaxed md:text-sm mx-0">Premium rooftop solar solutions by channel partner of solarium green energy limited engineered for performance, scale, and long-term financial return.
+
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 mb-16">
@@ -58,18 +58,18 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.4 }}
-          className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl"
-        >
-          {stats.map((s) => (
-            <div key={s.label} className="border-l-2 border-accent/50 pl-4">
+          className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl">
+
+          {stats.map((s) =>
+          <div key={s.label} className="border-l-2 border-accent/50 pl-4">
               <div className="font-display text-2xl md:text-3xl font-bold text-charcoal-foreground">{s.value}</div>
               <div className="text-sm text-charcoal-foreground/60">{s.label}</div>
             </div>
-          ))}
+          )}
         </motion.div>
       </div>
-    </section>
-  );
+    </section>);
+
 };
 
 export default HeroSection;
