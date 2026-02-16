@@ -32,7 +32,7 @@ const HeroSection = () => {
             <span className="text-sm font-medium text-accent">Energy Independence Starts Now</span>
           </div>
 
-          <h1 className="font-display text-5xl md:text-7xl font-bold leading-[0.95] tracking-tight text-charcoal-foreground mb-6 lg:text-7xl">Reduce your
+          <h1 className="font-display text-5xl md:text-7xl font-bold leading-[0.95] tracking-tight text-charcoal-foreground mb-6 lg:text-7xl">Reduce your 
 electricity bill to ₹0*<br />
             electricity bill<br />
             to <span className="text-gradient-gold">₹0*</span>
