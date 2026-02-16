@@ -7,7 +7,7 @@ import {
 } from "@/components/ui/accordion";
 
 const faqs = [
-  { q: "What is Solarium?", a: "Solarium is a leading solar energy company providing premium rooftop and ground-mount solar solutions for residential, commercial, and government projects across India." },
+  { q: "What is Solar & Services?", a: "Solar & Services is a leading solar energy company providing premium rooftop and ground-mount solar solutions for residential, commercial, and government projects across India." },
   { q: "What is a solar rooftop system?", a: "A solar rooftop system is a photovoltaic system installed on the roof of a building that converts sunlight into electricity, reducing your dependence on the grid." },
   { q: "Why should I go solar?", a: "Solar energy reduces your electricity bills to near zero, increases property value, provides energy independence, and contributes to a cleaner environment." },
   { q: "Is solar power safe?", a: "Yes, solar power is completely safe. Solar panels produce clean energy without emissions, noise, or hazardous byproducts. They are engineered to withstand extreme weather conditions." },
@@ -15,9 +15,9 @@ const faqs = [
   { q: "Does a rooftop solar PV system generate power during a power failure?", a: "Grid-tied systems shut down during power failures for safety. However, hybrid systems with battery storage can continue to provide power during outages." },
   { q: "What kind of appliances can I use on Solar Power?", a: "You can run all standard household and commercial appliances including ACs, refrigerators, lights, fans, computers, and industrial machinery depending on your system size." },
   { q: "What is Net metering?", a: "Net metering is a billing mechanism that credits solar energy system owners for the electricity they add to the grid, effectively reducing your electricity bill." },
-  { q: "What installation services does Solarium offer?", a: "Solarium offers end-to-end installation services including site assessment, system design, procurement, installation, commissioning, and after-sales maintenance." },
+  { q: "What installation services does Solar & Services offer?", a: "Solar & Services offers end-to-end installation services including site assessment, system design, procurement, installation, commissioning, and after-sales maintenance." },
   { q: "How long does the installation process take?", a: "Residential installations typically take 2-5 days. Commercial and industrial projects may take 2-8 weeks depending on system size and complexity." },
-  { q: "Do you handle all the necessary permits and paperwork?", a: "Yes, Solarium handles all necessary permits, approvals, net metering applications, and government subsidy paperwork on your behalf." },
+  { q: "Do you handle all the necessary permits and paperwork?", a: "Yes, Solar & Services handles all necessary permits, approvals, net metering applications, and government subsidy paperwork on your behalf." },
 ];
 
 const FAQSection = () => {
