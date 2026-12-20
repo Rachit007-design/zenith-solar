@@ -4,10 +4,10 @@ import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-solar.jpg";
 
 const stats = [
-{ value: "65MW+", label: "Residential" },
-{ value: "30MW+", label: "Ground Mount" },
-{ value: "20,000+", label: "Homes Solarized" },
-{ value: "65+", label: "Cities Presence" }];
+  { value: "65MW+", label: "Residential" },
+  { value: "30MW+", label: "Ground Mount" },
+  { value: "20,000+", label: "Homes Solarized" },
+  { value: "65+", label: "Cities Presence" }];
 
 
 const HeroSection = () => {
@@ -32,8 +32,8 @@ const HeroSection = () => {
             <span className="text-sm font-medium text-accent">Energy Independence Starts Now</span>
           </div>
 
-          <h1 className="font-display text-5xl md:text-7xl font-bold leading-[0.95] tracking-tight text-charcoal-foreground mb-6 lg:text-7xl mx-0 px-0 py-0 my-[12px]">Reduce your
-electricity bill to ₹0*<br />
+          <h1 className="font-display text-5xl md:text-7xl font-bold leading-[0.95] tracking-tight text-charcoal-foreground mb-6 lg:text-7xl mx-0 px-0 py-0 my-[12px]">
+            Reduce your<br />
             electricity bill<br />
             to <span className="text-gradient-gold">₹0*</span>
           </h1>
@@ -43,13 +43,12 @@ electricity bill to ₹0*<br />
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 mb-16">
-            <Button className="bg-accent text-accent-foreground hover:bg-accent/90 text-base px-8 py-6 font-display font-semibold animate-glow-pulse">
-              Get Free Solar Consultation
-              <ArrowRight className="ml-2 w-5 h-5" />
-            </Button>
-            <Button variant="outline" className="border-charcoal-foreground/30 text-foreground hover:bg-charcoal-foreground/10 text-base px-8 py-6 font-display font-semibold">
-              Explore Solar Solutions
-            </Button>
+            <a href="https://wa.me/919119083868?text=Hi%2C%20I%20came%20from%20your%20website%20and%20I%E2%80%99m%20interested%20in%20installing%20solar%20panels.%20Please%20share%20pricing%20and%20details." target="_blank" rel="noopener noreferrer">
+              <Button className="bg-accent text-accent-foreground hover:bg-accent/90 text-base px-8 py-6 font-display font-semibold animate-glow-pulse">
+                Get Free Solar Consultation
+                <ArrowRight className="ml-2 w-5 h-5" />
+              </Button>
+            </a>
           </div>
         </motion.div>
 
@@ -61,7 +60,7 @@ electricity bill to ₹0*<br />
           className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl">
 
           {stats.map((s) =>
-          <div key={s.label} className="border-l-2 border-accent/50 pl-4">
+            <div key={s.label} className="border-l-2 border-accent/50 pl-4">
               <div className="font-display text-2xl md:text-3xl font-bold text-charcoal-foreground">{s.value}</div>
               <div className="text-sm text-charcoal-foreground/60">{s.label}</div>
             </div>
